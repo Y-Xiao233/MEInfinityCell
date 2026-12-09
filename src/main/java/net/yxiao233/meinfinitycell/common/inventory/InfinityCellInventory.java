@@ -63,7 +63,7 @@ public class InfinityCellInventory implements StorageCell {
 
     @Override
     public void getAvailableStacks(KeyCounter out) {
-        out.add(this.key, Meinfinitycell.getMax(this.key));
+        out.set(this.key, Meinfinitycell.getMax(this.key));
     }
 
     @Override
