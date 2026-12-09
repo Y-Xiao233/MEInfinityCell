@@ -66,7 +66,7 @@ public class KeyList {
     public void getAvailableStacks(KeyCounter out){
         this.keys.forEach(keySupplier -> {
             if(keySupplier != null && keySupplier.get() != null){
-                out.add(keySupplier.get(), Meinfinitycell.getMax(keySupplier.get()));
+                out.set(keySupplier.get(), Meinfinitycell.getMax(keySupplier.get()));
             }
         });
     }
